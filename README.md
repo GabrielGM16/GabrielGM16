@@ -8,7 +8,7 @@
 
 ## 🧠 Sobre mí
 
-Soy **técnico en desarrollo de software** con experiencia profesional desarrollando **aplicaciones web completas**, desde la base de datos hasta el despliegue en servidores Linux.  
+Soy **Ingeniero en desarrollo de software** con experiencia profesional desarrollando **aplicaciones web completas**, desde la base de datos hasta el despliegue en servidores Linux.  
 Trabajo principalmente en proyectos **reales y productivos**, enfocados en optimizar procesos, automatizar operaciones y generar valor con software bien estructurado.
 
 Actualmente participo activamente en el desarrollo y mantenimiento de sistemas internos tipo ERP, dashboards, APIs y aplicaciones web, cuidando tanto la **lógica de negocio** como la **infraestructura**.
